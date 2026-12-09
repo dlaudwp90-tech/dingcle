@@ -14,6 +14,6 @@ DINGCLE의 모빌리티·항법 소프트웨어, 클라우드 플랫폼 및 소�
 
 사업 분야 문구와 운영자 정보는 `public/index.html`, 디자인은 `public/styles.css`에 있습니다. 로고는 `public/assets`에 있습니다.
 
-첫 화면의 경로 지도는 `index.html` 안의 SVG로 그렸습니다. 지도 위 정류장 라벨의 위치는 각 `.stop` 링크의 `--x`, `--y` 값(지도 기준 %)으로 맞춥니다.
+사업 분야 사진은 `public/assets/photos`에 WebP로 넣었습니다. 사진을 바꿀 때는 같은 파일명으로 덮어쓰면 됩니다.
 
 글꼴은 Pretendard(SIL Open Font License)를 페이지에 쓰는 글자만 남겨 `public/assets/fonts`에 넣었습니다.
