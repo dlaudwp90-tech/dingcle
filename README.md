@@ -12,6 +12,8 @@ DINGCLE의 모빌리티·항법 소프트웨어, 클라우드 플랫폼 및 소�
 
 ## 파일 수정
 
-서비스 문구와 연락처는 `public/index.html`, 디자인은 `public/styles.css`, 로고와 도로 이미지는 `public/assets`에 있습니다. 문의 링크는 방문자의 이메일 앱이나 전화 앱을 엽니다.
+사업 분야 문구와 운영자 정보는 `public/index.html`, 디자인은 `public/styles.css`에 있습니다. 로고는 `public/assets`에 있습니다.
 
-`public/assets/mobility-city.webp`는 내장 ImageGen에서 한국의 강변 도시를 배경으로 생성했습니다. 해 질 무렵, 곡선형 고가도로와 흰색·인디고 차량 궤적을 담은 항공사진을 요청했습니다.
+첫 화면의 경로 지도는 `index.html` 안의 SVG로 그렸습니다. 지도 위 정류장 라벨의 위치는 각 `.stop` 링크의 `--x`, `--y` 값(지도 기준 %)으로 맞춥니다.
+
+글꼴은 Pretendard(SIL Open Font License)를 페이지에 쓰는 글자만 남겨 `public/assets/fonts`에 넣었습니다.

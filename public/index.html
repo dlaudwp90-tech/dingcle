@@ -3,126 +3,174 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DINGCLE의 모빌리티·GPS 항법 소프트웨어, 클라우드 SaaS·PaaS, IoT·데이터 솔루션과 맞춤 개발 사업을 소개합니다.">
-  <meta name="theme-color" content="#f7f8fc">
+  <title>DINGCLE | 내비게이션·클라우드 소프트웨어 개발</title>
+  <meta name="description" content="DINGCLE은 내비게이션·GPS 항법 소프트웨어, IoT·데이터 소프트웨어, 클라우드 SaaS·PaaS와 맞춤 소프트웨어 개발을 준비하고 있습니다.">
+  <meta name="theme-color" content="#eef1f7">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="DINGCLE | 모빌리티 · 클라우드 소프트웨어">
-  <meta property="og:description" content="내비게이션과 차량용 소프트웨어부터 IoT, 클라우드 플랫폼, 맞춤 개발까지 DINGCLE의 사업 분야를 살펴보세요.">
-  <title>DINGCLE | 모빌리티 · 클라우드 소프트웨어</title>
+  <meta property="og:title" content="DINGCLE | 내비게이션·클라우드 소프트웨어 개발">
+  <meta property="og:description" content="길을 안내하는 소프트웨어부터 서비스를 운영하는 클라우드까지, DINGCLE의 사업 분야를 소개합니다.">
   <link rel="icon" type="image/svg+xml" href="assets/dingcle-icon.svg">
+  <link rel="preload" href="assets/fonts/pretendard-subset.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 바로가기</a>
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="DINGCLE 홈">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="DINGCLE 처음으로">
         <img src="assets/dingcle-light.svg" alt="DINGCLE" width="371" height="76">
       </a>
-      <nav aria-label="주 메뉴">
-        <a href="#services">사업 분야</a>
-        <a href="#development">개발·운영</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="#route">사업 분야</a>
+        <a href="#operator">운영자 정보</a>
       </nav>
-      <a class="button button-header" href="#contact">프로젝트 문의</a>
+      <a class="btn btn-solid" href="#operator">프로젝트 문의</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-media">
-        <img src="assets/mobility-city.webp" width="1536" height="1024" alt="" fetchpriority="high">
-      </div>
-      <div class="hero-content">
-        <p class="hero-category">모빌리티 · 클라우드 소프트웨어</p>
-        <h1 id="hero-title">이동을 연결하는<br><span>소프트웨어</span></h1>
-        <p class="hero-description">내비게이션과 차량용 소프트웨어부터 IoT, 데이터 처리, 클라우드 플랫폼까지. DINGCLE은 서비스에 필요한 소프트웨어를 설계하고 개발합니다.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#services">사업 분야 보기</a>
-          <a class="button button-hero-outline" href="#contact">프로젝트 문의</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">길을 찾는 소프트웨어,<br>서비스를 움직이는 클라우드</h1>
+          <p class="lead">DINGCLE은 위치와 이동을 다루는 소프트웨어를 만듭니다. 차 안의 내비게이션부터 현장의 IoT 기기, 웹에서 쓰는 서비스와 이를 운영하는 클라우드까지 한 경로로 설계하고 개발합니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#route">사업 분야 보기</a>
+            <a class="btn btn-line" href="#operator">프로젝트 문의</a>
+          </div>
         </div>
+
+        <figure class="route-map" aria-label="DINGCLE 사업 분야를 잇는 경로 지도">
+          <svg viewBox="0 0 600 480" role="presentation" focusable="false">
+            <rect width="600" height="480" fill="#f8f9fc"/>
+            <path class="river" d="M-10 392 C 110 352 170 420 290 384 S 470 300 610 330 L610 490 L-10 490Z"/>
+            <g class="blocks">
+              <rect x="20" y="24" width="150" height="96" rx="6"/>
+              <rect x="196" y="24" width="102" height="96" rx="6"/>
+              <rect x="324" y="24" width="72" height="40" rx="6"/>
+              <rect x="20" y="146" width="150" height="128" rx="6"/>
+              <rect x="276" y="216" width="118" height="58" rx="6"/>
+              <rect x="444" y="126" width="136" height="80" rx="6"/>
+              <rect x="444" y="232" width="136" height="60" rx="6"/>
+              <rect x="88" y="318" width="120" height="30" rx="6"/>
+            </g>
+            <g class="streets">
+              <path d="M0 136 H600"/><path d="M0 300 H600"/><path d="M184 0 V360"/>
+              <path d="M310 0 V340"/><path d="M420 0 V320"/><path d="M0 206 H184"/>
+              <path d="M310 82 H600"/>
+            </g>
+            <path id="route-line" class="route" d="M48 440 V320 Q48 300 68 300 H230 Q250 300 250 280 V210 Q250 190 270 190 H400 Q420 190 420 170 V102 Q420 82 440 82 H556"/>
+            <circle class="origin" cx="48" cy="440" r="9"/>
+            <g class="vehicle">
+              <circle r="13" fill="#fff"/>
+              <circle r="8" fill="#f5a524"/>
+              <animateMotion dur="3.2s" begin="0s" fill="freeze" calcMode="spline" keySplines=".45 0 .25 1" keyTimes="0;1" keyPoints="0;1">
+                <mpath href="#route-line"/>
+              </animateMotion>
+            </g>
+          </svg>
+          <a class="stop" href="#mobility" style="--x:24%;--y:62.5%"><span class="stop-dot"></span>모빌리티·GPS 항법</a>
+          <a class="stop" href="#iot" style="--x:41.6%;--y:46%"><span class="stop-dot"></span>IoT·데이터</a>
+          <a class="stop" href="#cloud" style="--x:58%;--y:39.6%"><span class="stop-dot"></span>클라우드·SaaS·PaaS</a>
+          <a class="stop stop-end" href="#custom" style="--x:92.6%;--y:17%"><span class="stop-dot"></span>맞춤 개발·운영</a>
+        </figure>
       </div>
     </section>
 
-    <section class="container section" id="services" aria-labelledby="services-title">
-      <div class="section-heading">
-        <h2 id="services-title">사업 분야</h2>
-        <p>이동을 안내하는 소프트웨어, 현장의 데이터를 다루는 도구, 웹에서 이용하는 서비스와 플랫폼을 개발합니다.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card">
-          <span class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m21 3-6.9 18-3.6-7.5L3 9.9 21 3Z"/><path d="M10.5 13.5 21 3"/></svg>
-          </span>
-          <h3>모빌리티·GPS 항법</h3>
-          <p>위치 정보와 전자지도를 활용해 길을 안내하고 차량의 안전운전을 지원합니다.</p>
-          <ul>
-            <li>내비게이션 소프트웨어</li>
-            <li>GPS용 컴퓨터 소프트웨어</li>
-            <li>GPS 항법 시스템용 소프트웨어</li>
-            <li>전자지도가 담긴 기록된 컴퓨터 소프트웨어</li>
-            <li>차량 안전운전을 위한 기록된 컴퓨터 소프트웨어</li>
-          </ul>
-        </article>
-        <article class="service-card">
-          <span class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.95 5.6 5.6 0 0 0-10.8-1.1A4.53 4.53 0 0 0 7 18Z"/></svg>
-          </span>
-          <h3>클라우드·SaaS·PaaS</h3>
-          <p>브라우저에서 사용하는 애플리케이션과 서비스 운영에 필요한 클라우드 플랫폼을 제공합니다.</p>
-          <ul>
-            <li>서비스형 소프트웨어(SaaS)</li>
-            <li>서비스형 플랫폼(PaaS)</li>
-            <li>내려받기 불가능한 소프트웨어의 온라인 임시사용 제공</li>
-            <li>애플리케이션 서비스 제공</li>
-            <li>클라우드 컴퓨팅 서비스</li>
-          </ul>
-        </article>
-        <article class="service-card">
-          <span class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M12 9v3m-6 3v-3h12v3"/></svg>
-          </span>
-          <h3>IoT·데이터·응용 소프트웨어</h3>
-          <p>기기를 연결하고 운영 상태를 원격에서 살피며, 수집된 데이터를 관리합니다.</p>
-          <ul>
-            <li>원격 모니터링 및 분석용 내려받기 가능한 컴퓨터 소프트웨어</li>
-            <li>사물인터넷 구현에 사용되는 컴퓨터 응용 소프트웨어</li>
-            <li>통신용 소프트웨어</li>
-            <li>데이터베이스 관리용 소프트웨어</li>
-            <li>내려받기 가능한 전자화폐용 소프트웨어</li>
-          </ul>
-        </article>
-        <article class="service-card" id="development">
-          <span class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-5 6 5 6m10-12 5 6-5 6m-3-14-4 16"/></svg>
-          </span>
-          <h3>맞춤 소프트웨어 개발·운영</h3>
-          <p>프로젝트의 사용 환경에 맞춰 소프트웨어를 설계하고, 설치와 유지관리를 지원합니다.</p>
-          <ul>
-            <li>컴퓨터 소프트웨어 개발</li>
-            <li>모바일폰용 지도 내비게이션 소프트웨어 설계</li>
-            <li>자동차 전장품 제어 소프트웨어 개발</li>
-            <li>빅데이터 처리를 위한 컴퓨터 소프트웨어 개발</li>
-            <li>컴퓨터 소프트웨어 설치 및 유지관리</li>
-          </ul>
-        </article>
+    <section class="route-section" id="route" aria-labelledby="route-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="route-title">사업 분야</h2>
+          <p>이동하는 사람과 차량, 연결된 기기, 그리고 이를 운영하는 웹 서비스까지. DINGCLE이 개발하고 제공하는 소프트웨어와 서비스입니다.</p>
+        </div>
+
+        <ol class="stations">
+          <li class="station" id="mobility">
+            <div class="station-head">
+              <h3>모빌리티·GPS 항법</h3>
+              <p>위치 정보와 전자지도로 길을 안내하고, 운전 중 위험을 알려 안전운전을 돕는 소프트웨어를 만듭니다.</p>
+            </div>
+            <ul class="goods">
+              <li>내비게이션 소프트웨어</li>
+              <li>GPS용 컴퓨터 소프트웨어</li>
+              <li>GPS 항법 시스템용 소프트웨어</li>
+              <li>전자지도가 담긴 기록된 컴퓨터 소프트웨어</li>
+              <li>차량 안전운전을 위한 기록된 컴퓨터 소프트웨어</li>
+            </ul>
+          </li>
+
+          <li class="station" id="iot">
+            <div class="station-head">
+              <h3>IoT·데이터 소프트웨어</h3>
+              <p>차량과 현장 기기를 연결해 상태를 원격으로 살피고, 모인 데이터와 결제를 관리하는 소프트웨어입니다.</p>
+            </div>
+            <ul class="goods">
+              <li>원격 모니터링 및 분석용 내려받기 가능한 컴퓨터 소프트웨어</li>
+              <li>사물 인터넷 구현에 사용되는 컴퓨터 응용 소프트웨어</li>
+              <li>통신용 소프트웨어</li>
+              <li>데이터베이스 관리용 소프트웨어</li>
+              <li>내려받기 가능한 전자화폐용 소프트웨어</li>
+            </ul>
+          </li>
+
+          <li class="station" id="cloud">
+            <div class="station-head">
+              <h3>클라우드·SaaS·PaaS</h3>
+              <p>설치 없이 브라우저에서 쓰는 서비스와, 그 서비스를 운영하는 클라우드 플랫폼을 제공합니다.</p>
+            </div>
+            <ul class="goods">
+              <li>서비스형 소프트웨어업(SaaS)</li>
+              <li>서비스형 플랫폼업(PaaS)</li>
+              <li>내려받기 불가능한 소프트웨어 온라인 임시사용 제공업</li>
+              <li>애플리케이션 서비스제공업</li>
+              <li>클라우드 컴퓨팅 서비스업</li>
+            </ul>
+          </li>
+
+          <li class="station station-end" id="custom">
+            <div class="station-head">
+              <h3>맞춤 소프트웨어 개발·운영</h3>
+              <p>고객의 차량, 기기, 서비스 환경에 맞춰 소프트웨어를 설계·개발하고 설치와 유지관리까지 맡습니다.</p>
+            </div>
+            <ul class="goods">
+              <li>컴퓨터 소프트웨어 개발업</li>
+              <li>모바일폰용 지도 내비게이션 소프트웨어 설계업</li>
+              <li>자동차 전장품 제어 소프트웨어 개발업</li>
+              <li>빅데이터 처리를 위한 컴퓨터 소프트웨어 개발업</li>
+              <li>컴퓨터 소프트웨어 설치 및 유지관리업</li>
+            </ul>
+          </li>
+        </ol>
       </div>
     </section>
-
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="container footer-inner">
-      <a class="brand" href="#top" aria-label="DINGCLE 홈">
-        <img src="assets/dingcle-light.svg" alt="DINGCLE" width="371" height="76">
-      </a>
-      <address class="operator-info">
-        <p><span class="operator-label">운영자</span>안성민 <span lang="en">(AHN, SUNG MIN)</span></p>
-        <p><span class="operator-label">이메일</span><a href="mailto:ahndalbok@naver.com?subject=DINGCLE%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%AC%B8%EC%9D%98">ahndalbok@naver.com</a></p>
-        <p><span class="operator-label">전화</span><a href="tel:+821047558010">010-4755-8010</a></p>
-      </address>
-      <p class="copyright">© 2026 DINGCLE. All rights reserved.</p>
+  <footer class="site-footer" id="operator" aria-labelledby="operator-title">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="assets/dingcle-dark.svg" alt="DINGCLE" width="371" height="76">
+        <p>개발 범위나 일정이 궁금하시면 이메일이나 전화로 문의해 주세요.</p>
+      </div>
+      <div class="operator">
+        <h2 id="operator-title">운영자 정보</h2>
+        <dl>
+          <div><dt>상호</dt><dd>DINGCLE</dd></div>
+          <div><dt>운영자</dt><dd>안성민 <span lang="en">(AHN, SUNG MIN)</span></dd></div>
+          <div><dt>이메일</dt><dd><a href="mailto:ahndalbok@naver.com?subject=DINGCLE%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%AC%B8%EC%9D%98">ahndalbok@naver.com</a></dd></div>
+          <div><dt>전화</dt><dd><a href="tel:+821047558010">010-4755-8010</a></dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 DINGCLE</p>
     </div>
   </footer>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('animateMotion').forEach(function (a) { a.setAttribute('dur', '0.01s'); });
+    }
+  </script>
 </body>
 </html>
