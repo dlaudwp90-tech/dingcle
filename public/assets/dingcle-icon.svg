@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"
+  viewBox="0 0 64 64" role="img" aria-label="DINGCLE">
+  <title>DINGCLE</title>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#4338E8"/>
+  <g fill="#FFFFFF" transform="translate(10.54 11.12) scale(.58)">
+    <path d="M21.2 1H37.4C57.6 1 73 16.5 73 36C73 54.6 59.6 68.9 40.8 70.8L50.1 54.7C55.6 50.8 59 44 59 36C59 24 49.8 15 37.4 15H13.1Z"/>
+    <path d="M2.5 24.3 15 17.1V57H41.3L33.2 71H5a4 4 0 0 1-4-4V26.9a3 3 0 0 1 1.5-2.6Z"/>
+  </g>
+</svg>

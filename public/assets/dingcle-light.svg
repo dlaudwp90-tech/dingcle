@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="371" height="76"
+  viewBox="0 0 371 76" role="img" aria-label="DINGCLE">
+  <title>DINGCLE</title>
+  <g fill="#4338E8" transform="translate(2 2)">
+    <path d="M21.2 1H37.4C57.6 1 73 16.5 73 36C73 54.6 59.6 68.9 40.8 70.8L50.1 54.7C55.6 50.8 59 44 59 36C59 24 49.8 15 37.4 15H13.1Z"/>
+    <path d="M2.5 24.3 15 17.1V57H41.3L33.2 71H5a4 4 0 0 1-4-4V26.9a3 3 0 0 1 1.5-2.6Z"/>
+  </g>
+  <g transform="translate(99 15.5)" fill="#121B33" fill-rule="evenodd">
+    <path transform="translate(0)" d="M0 0H15.1C29.1 0 37.7 8.7 37.7 22.5S29.1 45 15.1 45H0ZM7.4 6.7V38.3H14.9C24.4 38.3 30.2 32.5 30.2 22.5S24.4 6.7 14.9 6.7Z"/>
+    <path transform="translate(45.7)" d="M0 0H7.4V45H0Z"/>
+    <path transform="translate(63.2)" d="M0 0H7.3L29.2 33.3V0H36.4V45H29.1L7.2 11.7V45H0Z"/>
+    <path transform="translate(108.2)" d="M22.5-.6C29.4-.6 34.9 1.8 39.3 6.6L34.4 11.4C31.3 8 27.4 6.3 22.6 6.3C13.8 6.3 7.5 12.9 7.5 22.5S13.6 38.8 23 38.8C27 38.8 30.4 37.9 33.2 36V26.9H22.9V20.4H40.2V39.6C35.6 43.5 29.7 45.6 22.7 45.6C9.1 45.6 0 36.2 0 22.5S9.4-.6 22.5-.6Z"/>
+    <path transform="translate(156.3)" d="M22.5-.6C29.3-.6 34.8 1.8 39.2 6.6L34.2 11.5C31.1 8.1 27.4 6.3 22.6 6.3C13.8 6.3 7.5 13 7.5 22.5S13.8 38.7 22.6 38.7C27.5 38.7 31.4 36.8 34.5 33.4L39.4 38.2C35 43.1 29.3 45.6 22.5 45.6C9.3 45.6 0 36 0 22.5S9.3-.6 22.5-.6Z"/>
+    <path transform="translate(203.7)" d="M0 0H7.4V38.1H27.2V45H0Z"/>
+    <path transform="translate(238.4)" d="M0 0H30.6V6.7H7.4V18.8H27.3V25.4H7.4V38.3H30.6V45H0Z"/>
+  </g>
+</svg>
